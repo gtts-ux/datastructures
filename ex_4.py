@@ -4,3 +4,8 @@
 # Program powinien wyświetlić True lub False (typ bool).
 
 # Twoje rozwiązanie:
+
+print("Proszę, wpisz swój wiek:")
+wiek = int(input())
+pelnoletni = wiek >= 18
+print(pelnoletni)

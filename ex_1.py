@@ -3,3 +3,6 @@
 # Przykład: Jeśli użytkownik wpisze "Anna", program wyświetli "Cześć, Anna!"
 
 # Twoje rozwiązanie:
+
+imie = input("Witaj! Jak masz na imię?")
+print(f"Cześć, {imie}!")

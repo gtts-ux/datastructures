@@ -6,3 +6,8 @@
 # 4. Wyświetli wynik i jego typ
 
 # Twoje rozwiązanie:
+
+print("Proszę, wpisz liczbę całkowitą:")
+liczba_calkowita = int(input())
+liczba_zmiennoprzecinkowa = float(liczba_calkowita)
+print(f'Wynik konwersji to: {liczba_zmiennoprzecinkowa}, a jego typ to: {type(liczba_zmiennoprzecinkowa)}')

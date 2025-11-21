@@ -3,3 +3,8 @@
 # ile znaków ma to zdanie.
 
 # Twoje rozwiązanie:
+
+print("Proszę, wpisz dowolne zdanie:")
+zdanie = input()
+dlugosc = len(zdanie)
+print(f'Twoje zdanie ma {dlugosc} znaków.')
