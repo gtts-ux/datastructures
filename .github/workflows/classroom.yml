@@ -1,0 +1,420 @@
+name: Autograding Tests
+'on':
+- push
+- repository_dispatch
+permissions:
+  checks: write
+  actions: read
+  contents: read
+jobs:
+  run-autograding-tests:
+    runs-on: ubuntu-latest
+    if: github.actor != 'github-classroom[bot]'
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+    - name: Task1
+      id: task1
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task1
+        setup-command: pip install pytest
+        command: pytest test_exercises.py::test_ex_1 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task2
+      id: task2
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task2
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_2 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task3
+      id: task3
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task3
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_3 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task4
+      id: task4
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task4
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_4 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task5
+      id: task5
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task5
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_5 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task6
+      id: task6
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task6
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_6 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task7
+      id: task7
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task7
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_7 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task8
+      id: task8
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task8
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_8 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task9
+      id: task9
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task9
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_9 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task10
+      id: task10
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task10
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_10 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task11
+      id: task11
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task11
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_11 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task12
+      id: task12
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task12
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_12 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task13
+      id: task13
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task13
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_13 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task14
+      id: task14
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task14
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_14 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task15
+      id: task15
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task15
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_15 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task16
+      id: task16
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task16
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_16 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task17
+      id: task17
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task17
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_17 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task18
+      id: task18
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task18
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_18 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task19
+      id: task19
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task19
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_19 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task20
+      id: task20
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task20
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_20 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task21
+      id: task21
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task21
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_21 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task22
+      id: task22
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task22
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_22 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task23
+      id: task23
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task23
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_23 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task24
+      id: task24
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task24
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_24 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task25
+      id: task25
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task25
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_25 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task26
+      id: task26
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task26
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_26 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task27
+      id: task27
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task27
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_27 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task28
+      id: task28
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task28
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_28 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task29
+      id: task29
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task29
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_29 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task30
+      id: task30
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task30
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_30 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task31
+      id: task31
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task31
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_31 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task32
+      id: task32
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task32
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_32 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task33
+      id: task33
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task33
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_33 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task34
+      id: task34
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task34
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_34 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task35
+      id: task35
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task35
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_35 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task36
+      id: task36
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task36
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_36 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task37
+      id: task37
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task37
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_37 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task38
+      id: task38
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task38
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_38 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task39
+      id: task39
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task39
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_39 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Task40
+      id: task40
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Task40
+        setup-command: ''
+        command: pytest test_exercises.py::test_ex_40 -v
+        timeout: 2
+        max-score: 2.5
+    - name: Autograding Reporter
+      uses: classroom-resources/autograding-grading-reporter@v1
+      env:
+        TASK1_RESULTS: "${{steps.task1.outputs.result}}"
+        TASK2_RESULTS: "${{steps.task2.outputs.result}}"
+        TASK3_RESULTS: "${{steps.task3.outputs.result}}"
+        TASK4_RESULTS: "${{steps.task4.outputs.result}}"
+        TASK5_RESULTS: "${{steps.task5.outputs.result}}"
+        TASK6_RESULTS: "${{steps.task6.outputs.result}}"
+        TASK7_RESULTS: "${{steps.task7.outputs.result}}"
+        TASK8_RESULTS: "${{steps.task8.outputs.result}}"
+        TASK9_RESULTS: "${{steps.task9.outputs.result}}"
+        TASK10_RESULTS: "${{steps.task10.outputs.result}}"
+        TASK11_RESULTS: "${{steps.task11.outputs.result}}"
+        TASK12_RESULTS: "${{steps.task12.outputs.result}}"
+        TASK13_RESULTS: "${{steps.task13.outputs.result}}"
+        TASK14_RESULTS: "${{steps.task14.outputs.result}}"
+        TASK15_RESULTS: "${{steps.task15.outputs.result}}"
+        TASK16_RESULTS: "${{steps.task16.outputs.result}}"
+        TASK17_RESULTS: "${{steps.task17.outputs.result}}"
+        TASK18_RESULTS: "${{steps.task18.outputs.result}}"
+        TASK19_RESULTS: "${{steps.task19.outputs.result}}"
+        TASK20_RESULTS: "${{steps.task20.outputs.result}}"
+        TASK21_RESULTS: "${{steps.task21.outputs.result}}"
+        TASK22_RESULTS: "${{steps.task22.outputs.result}}"
+        TASK23_RESULTS: "${{steps.task23.outputs.result}}"
+        TASK24_RESULTS: "${{steps.task24.outputs.result}}"
+        TASK25_RESULTS: "${{steps.task25.outputs.result}}"
+        TASK26_RESULTS: "${{steps.task26.outputs.result}}"
+        TASK27_RESULTS: "${{steps.task27.outputs.result}}"
+        TASK28_RESULTS: "${{steps.task28.outputs.result}}"
+        TASK29_RESULTS: "${{steps.task29.outputs.result}}"
+        TASK30_RESULTS: "${{steps.task30.outputs.result}}"
+        TASK31_RESULTS: "${{steps.task31.outputs.result}}"
+        TASK32_RESULTS: "${{steps.task32.outputs.result}}"
+        TASK33_RESULTS: "${{steps.task33.outputs.result}}"
+        TASK34_RESULTS: "${{steps.task34.outputs.result}}"
+        TASK35_RESULTS: "${{steps.task35.outputs.result}}"
+        TASK36_RESULTS: "${{steps.task36.outputs.result}}"
+        TASK37_RESULTS: "${{steps.task37.outputs.result}}"
+        TASK38_RESULTS: "${{steps.task38.outputs.result}}"
+        TASK39_RESULTS: "${{steps.task39.outputs.result}}"
+        TASK40_RESULTS: "${{steps.task40.outputs.result}}"
+      with:
+        runners: task1,task2,task3,task4,task5,task6,task7,task8,task9,task10,task11,task12,task13,task14,task15,task16,task17,task18,task19,task20,task21,task22,task23,task24,task25,task26,task27,task28,task29,task30,task31,task32,task33,task34,task35,task36,task37,task38,task39,task40
