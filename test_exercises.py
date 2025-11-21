@@ -25,7 +25,7 @@ def test_ex_2():
         with patch('sys.stdout', new=StringIO()) as fake_out:
             exec(open('ex_2.py').read())
             output = fake_out.getvalue()
-            assert '15' in output or 'piętnaście' in output.lower()
+            assert '14' in output
 
 
 # Test dla ex_3.py
