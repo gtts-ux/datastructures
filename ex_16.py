@@ -7,3 +7,11 @@
 # - wyświetli wszystkie wartości
 
 # Twoje rozwiązanie:
+
+oceny = {"matematyka": 5, "polski": 4}
+
+oceny["angielski"] = 5
+oceny["polski"] = 5
+
+print(oceny.keys())
+print(oceny.values())

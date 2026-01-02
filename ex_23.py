@@ -4,3 +4,7 @@
 # Wyświetl True jeśli tak, False jeśli nie.
 
 # Twoje rozwiązanie:
+
+zdanie = input("Podaj zdanie: ")
+
+print("python" in zdanie.lower())

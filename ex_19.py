@@ -6,3 +6,12 @@
 # Wyświetl oryginalną listę, zbiór i końcową listę bez duplikatów.
 
 # Twoje rozwiązanie:
+
+lista = [1, 2, 2, 3, 3, 3, 4, 5, 5]
+
+zbior = set(lista)
+lista_bez_duplikatow = list(zbior)
+
+print(lista)
+print(zbior)
+print(lista_bez_duplikatow)

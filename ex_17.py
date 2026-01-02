@@ -7,3 +7,14 @@
 # Spróbuj zmienić pierwszy element krotki - co się stanie?
 
 # Twoje rozwiązanie:
+
+dni = ("poniedziałek", "wtorek", "środa")
+
+print(dni)
+print(dni[1])
+print(len(dni))
+
+try:
+    dni[0] = "niedziela"
+except TypeError as e:
+    print(e)

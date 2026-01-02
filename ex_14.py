@@ -7,3 +7,12 @@
 # - wyświetli końcową listę i jej długość
 
 # Twoje rozwiązanie:
+
+liczby = [10, 20, 30]
+
+liczby.append(40)
+liczby.insert(1, 15)
+liczby.remove(20)
+
+print(liczby)
+print(len(liczby))

@@ -4,3 +4,8 @@
 # Wyświetl zmodyfikowane zdanie.
 
 # Twoje rozwiązanie:
+
+zdanie = input("Podaj zdanie: ")
+
+zmienione_zdanie = zdanie.replace("zły", "dobry")
+print(zmienione_zdanie)

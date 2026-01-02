@@ -10,3 +10,14 @@
 # - średnią ocen
 
 # Twoje rozwiązanie:
+
+film = {
+    "tytul": "IT",
+    "rok": 2017,
+    "gatunki": ["Horror", "sci-fi"],
+    "oceny": (7, 9, 10)
+}
+
+print(film)
+print(film["gatunki"][0])
+print(sum(film["oceny"]) / len(film["oceny"]))

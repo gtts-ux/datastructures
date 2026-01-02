@@ -5,3 +5,8 @@
 # Jeśli owocu nie ma w magazynie, wyświetl komunikat "Brak w magazynie".
 
 # Twoje rozwiązanie:
+
+magazyn = {"jabłka": 50, "banany": 30, "pomarańcze": 25}
+
+owoc = input("Podaj owoc: ")
+print(magazyn.get(owoc, "Brak w magazynie"))

@@ -5,3 +5,9 @@
 # - tekst z pierwszą literą wielką
 
 # Twoje rozwiązanie:
+
+tekst = input("Podaj tekst: ")
+
+print(tekst.upper())
+print(tekst.lower())
+print(tekst.capitalize())

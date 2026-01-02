@@ -8,3 +8,9 @@
 # - wyświetli liczbę uczniów w słowniku
 
 # Twoje rozwiązanie:
+oceny = {"Anna": 5, "Bartek": 4, "Cecylia": 5, "Damian": 3}
+
+print(oceny["Anna"])
+print(oceny["Bartek"])
+print("Ewa" in oceny)
+print(len(oceny))

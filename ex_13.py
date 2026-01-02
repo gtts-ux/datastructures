@@ -7,3 +7,10 @@
 # - długość listy
 
 # Twoje rozwiązanie:
+
+owoce = ["jabłko", "banan", "truskawka", "pomarańcza", "winogrono"]
+
+print(owoce)
+print(owoce[0])
+print(owoce[-1])
+print(len(owoce))

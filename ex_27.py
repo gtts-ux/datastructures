@@ -6,3 +6,11 @@
 # - pierwiastek kwadratowy z wartości bezwzględnej
 
 # Twoje rozwiązanie:
+
+import math
+
+liczba = float(input("Podaj liczbę: "))
+
+print(abs(liczba))
+print(liczba ** 3)
+print(math.sqrt(abs(liczba)))

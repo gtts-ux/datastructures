@@ -3,3 +3,8 @@
 # Program powinien policzyć, ile razy ta litera występuje w zdaniu.
 
 # Twoje rozwiązanie:
+
+zdanie = input("Podaj zdanie: ")
+litera = input("Podaj literę: ")
+
+print(zdanie.count(litera))

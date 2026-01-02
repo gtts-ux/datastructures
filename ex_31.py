@@ -5,3 +5,8 @@
 # - listę w odwrotnej kolejności
 
 # Twoje rozwiązanie:
+
+lista = ["a", "b", "c", "d", "e"]
+
+print(lista)
+print(lista[::-1])

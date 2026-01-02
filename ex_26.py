@@ -4,3 +4,9 @@
 # Wyświetl listę słów oraz liczbę słów w zdaniu.
 
 # Twoje rozwiązanie:
+
+zdanie = input("Podaj zdanie: ")
+
+slowa = zdanie.split()
+print(slowa)
+print(len(slowa))

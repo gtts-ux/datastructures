@@ -6,3 +6,9 @@
 # - listę posortowaną malejąco
 
 # Twoje rozwiązanie:
+
+liczby = [42, 7, 19, 3, 25]
+
+print(liczby)
+print(sorted(liczby))
+print(sorted(liczby, reverse=True))
